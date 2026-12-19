@@ -1,0 +1,22 @@
+# Compilation
+.build/
+core/target/
+dist/
+
+# Xcode et Swift Package Manager
+.swiftpm/
+DerivedData/
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# Secrets : le certificat de signature reste hors du dépôt
+*.p12
+*.pem
+*.key
+.env
+.env.*
+
+# Réglages personnels de Claude Code
+.claude/settings.local.json
